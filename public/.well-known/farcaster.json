@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "name": "Farcaster Blackjack",
+  "description": "Play Blackjack on Farcaster",
+  "icon": "https://YOUR_DOMAIN/icon.png",
+  "action_url": "https://YOUR_DOMAIN",
+  "screenshot_url": "https://YOUR_DOMAIN/screenshot.png",
+  "supported_actions": [
+    {
+      "action": "play_blackjack",
+      "description": "Play a game of Blackjack"
+    }
+  ]
+}
